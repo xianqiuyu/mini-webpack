@@ -1,0 +1,32 @@
+{
+  "name": "mini-webpack",
+  "version": "1.0.0",
+  "description": "🎯 从零实现一个简易版 Webpack，深入理解模块打包原理",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "mini-webpack": "./bin/mini-webpack.js"
+  },
+  "scripts": {
+    "build": "node src/index.js",
+    "test": "vitest",
+    "example": "node examples/run.js"
+  },
+  "keywords": [
+    "webpack",
+    "bundler",
+    "module",
+    "build-tools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/parser": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "@babel/traverse": "^7.23.0"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0"
+  }
+}
